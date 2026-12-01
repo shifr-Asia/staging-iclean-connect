@@ -29,7 +29,7 @@
           </div>
           <div class="mt-4 grid gap-x-6 gap-y-2 text-[13px] sm:grid-cols-2">
             <p><span class="text-slate-500">PIC:</span> {{ n.pic }}</p>
-            <p><span class="text-slate-500">WhatsApp:</span> {{ n.phone }}</p>
+            <p><span class="text-slate-500">Telepon:</span> {{ n.phone }}</p>
             <p><span class="text-slate-500">Email:</span> {{ n.email }}</p>
             <p><span class="text-slate-500">NPWP:</span> {{ n.npwp }}</p>
             <p><span class="text-slate-500">Industri:</span> {{ n.industry }}</p>
@@ -52,7 +52,7 @@
           <ol class="mt-2 space-y-1.5">
             <li>1. Akun marketplace ditautkan ke kode pelanggan Ukirama (lama atau baru).</li>
             <li>2. Price list, kontrak, termin, dan saldo kredit dibaca dari Ukirama.</li>
-            <li>3. Sales PIC & wilayah ditetapkan; klien menerima notifikasi WhatsApp.</li>
+            <li>3. Sales PIC & wilayah ditetapkan; klien menerima notifikasi email.</li>
           </ol>
         </div>
       </div>
@@ -145,7 +145,7 @@ const tabs = computed(() => [
   { id: 'sync', label: 'Sinkron Ukirama', n: 0 },
 ])
 const matches = [
-  { code: 'C-01342', title: 'Buat pelanggan baru di Ukirama → C-01342', desc: 'Tidak ditemukan data dengan NPWP atau nomor WhatsApp yang sama.' },
+  { code: 'C-01342', title: 'Buat pelanggan baru di Ukirama → C-01342', desc: 'Tidak ditemukan data dengan NPWP atau email yang sama.' },
   { code: 'C-00977', title: 'Tautkan ke C-00977 · Bersih Jaya Laundry (Denpasar)', desc: 'Nama mirip, pernah membeli lewat Sales pada 2025. Riwayat & harga ikut terbawa.' },
 ]
 const choice = ref('C-01342')

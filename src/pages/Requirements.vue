@@ -138,7 +138,7 @@ const iclean = [
   ] },
   { title: 'Pelanggan', items: [
     ['Daftar pelanggan eksisting + kode pelanggan Ukirama', 'Untuk menautkan akun marketplace.'],
-    ['PIC & kontak (email kerja, WhatsApp)', 'Untuk undangan akun dan login OTP.'],
+    ['PIC & email kerja per pelanggan', 'Untuk undangan akun, login, dan notifikasi (email jadi jalur utama).'],
     ['Alamat kirim per pelanggan', 'Gudang pusat / cabang, penerima, jam terima barang, region.'],
     ['Kontrak klien eksisting', 'Pastikan nomor, periode, cakupan produk/region, dan harga kontrak sudah tercatat di Ukirama.'],
     ['Termin (TOP) & limit kredit', 'Sudah tercatat di Ukirama; menentukan siapa yang boleh bayar dengan Invoice/TOP.'],
@@ -162,6 +162,12 @@ const iclean = [
     ['Fitur pembayaran Ukirama yang aktif', 'VA bank apa saja dan QRIS yang sudah aktif di akun Ukirama iClean.'],
     ['Aturan masa berlaku VA/QRIS', 'Mis. 24 jam; apa yang terjadi bila lewat.'],
     ['Kapan pakai VA/QRIS vs Invoice/TOP', 'Klien baru wajib bayar di muka? Bila limit kredit habis?'],
+  ] },
+  { title: 'Komunikasi (email jalur utama)', items: [
+    ['Domain & alamat pengirim email', 'Mis. no-reply@icleanplus.id; perlu akses DNS untuk SPF, DKIM, DMARC agar email tidak masuk spam.'],
+    ['Layanan email transaksional', 'SMTP iClean yang sudah ada atau layanan email transaksional (mis. Amazon SES, Brevo).'],
+    ['Alamat email tim Sales & Admin', 'Penerima notifikasi pesanan, quotation, dan verifikasi akun.'],
+    ['WhatsApp Cloud API (opsional)', 'Hanya bila ingin diaktifkan: akun Meta Business terverifikasi, nomor resmi, template disetujui; biaya per pesan.'],
   ] },
   { title: 'Migrasi & website', items: [
     ['Data akun/pesanan di oxphere.com', 'Yang perlu dibawa, bila ada.'],

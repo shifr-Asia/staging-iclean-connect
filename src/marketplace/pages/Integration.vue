@@ -7,7 +7,7 @@
     <div class="mcard mt-5 grid items-stretch gap-3 rounded-2xl border border-slate-200 bg-white p-4 sm:p-6 lg:grid-cols-[1fr_auto_1.1fr_auto_1fr]">
       <Box title="icleanplus.id" sub="Website & CMS" :lines="['Halaman produk', 'Tombol Beli Sekarang → kode item']" color="#64748b" />
       <Arrow label="SKU" />
-      <Box title="order.icleanplus.id" sub="B2B Marketplace" :lines="['Keranjang, checkout, akun', 'Cache data Ukirama (baca)', 'Tampilkan VA/QRIS dari Ukirama', 'Notifikasi WA & email']" color="#008FD4" />
+      <Box title="order.icleanplus.id" sub="B2B Marketplace" :lines="['Keranjang, checkout, akun', 'Cache data Ukirama (baca)', 'Tampilkan VA/QRIS dari Ukirama', 'Notifikasi email & in-app (WhatsApp opsional)']" color="#008FD4" />
       <Arrow label="API" both />
       <Box title="Ukirama ERP" sub="Sumber kebenaran" :lines="['Item, stok, price list', 'Pelanggan, kontrak, TOP, saldo kredit', 'Quotation, SO, DO, invoice', 'VA/QRIS & penerimaan pembayaran']" color="#0f9f6e" />
     </div>

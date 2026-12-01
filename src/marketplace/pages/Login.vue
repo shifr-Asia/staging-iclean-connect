@@ -18,12 +18,12 @@
         <h1 class="font-heading text-xl font-extrabold text-slate-900">Masuk</h1>
 
         <template v-if="step === 1">
-          <label class="mt-5 block text-[13px] font-semibold text-slate-700">Email atau nomor WhatsApp</label>
+          <label class="mt-5 block text-[13px] font-semibold text-slate-700">Email kerja</label>
           <input v-model="ident" class="mt-1.5 w-full rounded-lg border border-slate-300 px-3 py-2.5 text-sm focus:border-[#008FD4] focus:outline-none" placeholder="purchasing@perusahaan.co.id" />
-          <button class="mt-4 w-full rounded-lg bg-[#008FD4] py-2.5 font-semibold text-white hover:bg-[#016EA3] disabled:bg-slate-300" :disabled="!ident" @click="step = 2">Kirim kode OTP</button>
+          <button class="mt-4 w-full rounded-lg bg-[#008FD4] py-2.5 font-semibold text-white hover:bg-[#016EA3] disabled:bg-slate-300" :disabled="!ident" @click="step = 2">Kirim kode ke email</button>
         </template>
         <template v-else>
-          <p class="mt-3 text-[13px] text-slate-600">Kode 6 digit dikirim ke <strong>{{ ident }}</strong>.</p>
+          <p class="mt-3 text-[13px] text-slate-600">Kode 6 digit dikirim ke email <strong>{{ ident }}</strong>.</p>
           <div class="mt-3 flex gap-2">
             <input v-for="i in 6" :key="i" maxlength="1" class="h-11 w-full rounded-lg border border-slate-300 text-center text-lg font-bold" :value="'482916'[i - 1]" />
           </div>

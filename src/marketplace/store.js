@@ -234,7 +234,7 @@ export const notifications = computed(() => {
   for (const o of state.orders.filter((x) => x.customerId === persona.value.id)) {
     if (o.type === 'quote') {
       if (o.quoteStatus === 'issued') out.push({ key: o.id + 'qt', orderId: o.id, kind: 'quote', title: 'Quotation terbit', body: `${o.ukiramaRef} untuk ${o.id} siap disetujui · berlaku sampai ${o.validUntil}`, at: o.issuedAt })
-      else if (o.quoteStatus === 'requested') out.push({ key: o.id + 'rq', orderId: o.id, kind: 'info', title: 'Permintaan penawaran terkirim', body: `${o.id} diteruskan ke Sales. Quotation akan dikirim via WhatsApp & email.`, at: o.createdAt })
+      else if (o.quoteStatus === 'requested') out.push({ key: o.id + 'rq', orderId: o.id, kind: 'info', title: 'Permintaan penawaran terkirim', body: `${o.id} diteruskan ke Sales. Quotation akan dikirim via email & notifikasi aplikasi.`, at: o.createdAt })
       continue
     }
     const labels = ['Pesanan dibuat di Ukirama', 'Invoice terbit', 'Pembayaran diterima', 'Pesanan dikemas', 'Pesanan dikirim', 'Pesanan diterima']

@@ -22,7 +22,7 @@
           </div>
           <Field label="Nama PIC" v-model="f.pic" />
           <Field label="Email kerja" v-model="f.email" />
-          <Field label="Nomor WhatsApp" v-model="f.phone" />
+          <Field label="Nomor telepon (opsional)" v-model="f.phone" />
           <div class="sm:col-span-2"><Field label="Alamat pengiriman utama" v-model="f.address" /></div>
           <div class="sm:col-span-2">
             <label class="block text-[13px] font-semibold text-slate-700">Sudah pernah membeli dari iClean?</label>
@@ -40,7 +40,7 @@
       <div v-else class="mt-4 rounded-2xl border border-slate-200 bg-white p-6 text-center">
         <span class="mx-auto grid h-14 w-14 place-items-center rounded-full bg-amber-100 text-amber-600"><Clock class="h-7 w-7" /></span>
         <p class="mt-3 font-heading text-lg font-extrabold text-slate-900">Pendaftaran diterima</p>
-        <p class="mx-auto mt-1 max-w-md text-[13px] text-slate-600">Sales iClean akan memverifikasi data {{ f.company }} (biasanya 1 hari kerja) dan menghubungi Anda melalui WhatsApp. Sementara itu Anda tetap bisa menjelajah katalog dan menyiapkan keranjang.</p>
+        <p class="mx-auto mt-1 max-w-md text-[13px] text-slate-600">Sales iClean akan memverifikasi data {{ f.company }} (biasanya 1 hari kerja) dan mengirim konfirmasi ke email Anda. Sementara itu Anda tetap bisa menjelajah katalog dan menyiapkan keranjang.</p>
         <div class="mt-4 flex justify-center gap-2">
           <RouterLink to="/marketplace" class="rounded-lg border border-slate-200 px-4 py-2 text-[13px] font-semibold text-slate-700">Jelajah katalog</RouterLink>
           <RouterLink to="/marketplace/sales" class="rounded-lg bg-slate-900 px-4 py-2 text-[13px] font-semibold text-white">Lihat dari sisi Sales →</RouterLink>

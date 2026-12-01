@@ -34,7 +34,7 @@
         <div v-if="o.type === 'quote'" class="mcard rounded-2xl border p-3 sm:p-5" :class="o.quoteStatus === 'issued' ? 'border-[#008FD4] bg-sky-50/50' : 'border-amber-200 bg-amber-50/60'">
           <template v-if="o.quoteStatus === 'requested'">
             <p class="flex items-center gap-2 font-semibold text-amber-900"><Clock class="h-4 w-4" /> Menunggu quotation dari Sales</p>
-            <p class="mt-1 text-[13px] text-amber-900/80">Sales {{ persona.sales || 'iClean' }} menyiapkan harga sesuai kuantitas, area kirim, dan kebutuhan Anda. Notifikasi dikirim via WhatsApp & email saat quotation terbit.</p>
+            <p class="mt-1 text-[13px] text-amber-900/80">Sales {{ persona.sales || 'iClean' }} menyiapkan harga sesuai kuantitas, area kirim, dan kebutuhan Anda. Notifikasi dikirim via email dan aplikasi saat quotation terbit.</p>
           </template>
           <template v-else-if="o.quoteStatus === 'issued'">
             <p class="flex items-center gap-2 font-semibold text-[#003C80]"><FileText class="h-4 w-4" /> Quotation {{ o.ukiramaRef }} terbit</p>
